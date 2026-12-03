@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "generado": "2026-12-03T21:06:42.102Z",
+  "entrada": "pregunta",
+  "salidas": [
+    "dominio",
+    "tema",
+    "intencion"
+  ],
+  "representacion": "bag_of_words_binario",
+  "normalizacion": "minusculas_sin_acentos_stopwords_controladas",
+  "vocabulario_size": 428,
+  "labels": {
+    "dominio": [
+      "contacto",
+      "equipo_clinico",
+      "instalaciones_tecnologia",
+      "privacidad_legal",
+      "tratamientos"
+    ],
+    "tema": [
+      "accesibilidad",
+      "blanqueamiento",
+      "carillas",
+      "cedula_profesional",
+      "citas",
+      "clinica",
+      "correo",
+      "diseno_sonrisa",
+      "endodoncia",
+      "equipo",
+      "estacionamiento",
+      "filosofia_atencion",
+      "formacion_academica",
+      "horarios",
+      "identidad_doctora",
+      "implantes",
+      "limpieza",
+      "medios_contacto",
+      "odontologia_general",
+      "odontopediatria",
+      "operatoria",
+      "ortodoncia",
+      "periodoncia",
+      "precios",
+      "privacidad",
+      "protesis",
+      "redes_sociales",
+      "rehabilitacion",
+      "resinas",
+      "ruta",
+      "seguimiento",
+      "servicios_generales",
+      "tecnologia",
+      "telefono",
+      "trayectoria_profesional",
+      "ubicacion",
+      "ubicacion_practica",
+      "urgencias",
+      "valoracion",
+      "whatsapp"
+    ],
+    "intencion": [
+      "consultar_contacto",
+      "consultar_equipo",
+      "consultar_instalaciones",
+      "consultar_privacidad",
+      "consultar_tratamiento",
+      "solicitar_cita"
+    ]
+  },
+  "config": {
+    "testRatio": 0.2,
+    "seed": 20261103,
+    "epochs": 80,
+    "batchSize": 8,
+    "minFrecuenciaPalabra": 1,
+    "paciencia": 12
+  }
+}
